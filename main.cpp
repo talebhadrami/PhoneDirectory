@@ -209,4 +209,5 @@ void searchContacts(const vector<Contact>& contacts) {
         cout << "No contacts found matching '" << searchTerm << "'" << endl;
     }
     cout << "----------------------" << endl;
+    // Tâche 1 - Version console complète
 }
